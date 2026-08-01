@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh &amp; Tasty fast food delivered fast. Burgers, pizza, fries and more — made to order." />
+  <title>Flame &amp; Grill — Classic Fast Food, Delivered Fast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lobster&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body>
+  <!-- ======= Header / Nav ======= -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg-red" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#d43b2f"/><stop offset="1" stop-color="#8e1f16"/>
+            </linearGradient>
+            <linearGradient id="lg-gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f0c26b"/><stop offset="1" stop-color="#d9963d"/>
+            </linearGradient>
+          </defs>
+          <circle cx="20" cy="20" r="19" fill="url(#lg-red)"/>
+          <circle cx="20" cy="20" r="13.5" fill="#241d18"/>
+          <g stroke="url(#lg-gold)" stroke-width="1.3" stroke-linecap="round">
+            <line x1="13" y1="29.5" x2="27" y2="29.5"/>
+            <line x1="15.5" y1="26.5" x2="24.5" y2="26.5"/>
+          </g>
+          <path d="M20 11c2.6 2.9 4.6 5.4 4.6 8.1a4.6 4.6 0 0 1-9.2 0c0-1 .3-1.9.7-2.8l1.1 1.5c.2-.9.5-2 .9-2.9.4-1.1 1-2.2 1.9-3.9z" fill="url(#lg-gold)"/>
+          <path d="M20 16.4c1.2 1.4 2 2.4 2 3.2a2 2 0 0 1-4 0c0-.5.3-1 .6-1.5l.5.7c.1-.5.2-.9.9-2.4z" fill="#fff6e8"/>
+        </svg>
+        <span>Flame <span class="accent">&amp; Grill</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">Why Us</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#order" class="btn btn-primary btn-sm">Order Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======= Hero ======= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><span class="badge-dot"></span>Flame-grilled fast food, since 2018</span>
+          <h1>Crave it?<br /><span class="accent">We deliver it</span> hot.</h1>
+          <p>Juicy burgers, loaded pizzas, crispy fries and thick shakes — made fresh when you order and delivered to your door in under 30 minutes.</p>
+          <div class="hero-btns">
+            <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+            <a href="#order" class="btn btn-ghost">Order Online</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>15k+</strong><span>Happy Customers</span></div>
+            <div><strong>4.9/5</strong><span>Average Rating</span></div>
+            <div><strong>30min</strong><span>Avg. Delivery</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-frame">
+            <img src="images/hero-burger.jpg" alt="Flame-grilled classic cheeseburger served fresh" class="hero-img" />
+            <div class="overlay-card rating-card">
+              <div class="rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <div class="overlay-meta"><strong>4.9/5</strong><span>1,200+ reviews</span></div>
+            </div>
+            <div class="overlay-card delivery-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              <div class="overlay-meta"><strong>30 min</strong><span>Avg. delivery time</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Features ======= -->
+    <section class="features" id="about">
+      <div class="container">
+        <h2 class="section-title">Why customers love <span class="accent">Flame &amp; Grill</span></h2>
+        <p class="section-sub">We obsess over every order so your only job is to enjoy it.</p>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Fresh Ingredients</h3>
+            <p>Vegetables sourced daily, real cheese and 100% halal-certified meat. Nothing frozen, nothing yesterday.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>30-Min Delivery</h3>
+            <p>Our own riders get your order to your door hot and on time — or the next one is on us.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><path d="M22 6c0 2-2 3-2 3s-2-1-2-3 2-3 2-3 2 1 2 3z"/></svg>
+            </div>
+            <h3>Made to Order</h3>
+            <p>Every burger is grilled the moment you hit order. That's the Flame &amp; Grill difference you can taste.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Hot &amp; On Time</h3>
+            <p>Insulated bags and heat-sealed packaging keep everything crisp, cheesy and exactly as it should be.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Menu ======= -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <h2 class="section-title">Our <span class="accent">Menu</span></h2>
+        <p class="section-sub">Hand-picked crowd favourites. Tap a category to filter.</p>
+        <div class="menu-tabs" id="menuTabs" role="tablist">
+          <button class="menu-tab active" data-filter="all" role="tab">All</button>
+          <button class="menu-tab" data-filter="burger" role="tab">Burgers</button>
+          <button class="menu-tab" data-filter="pizza" role="tab">Pizza</button>
+          <button class="menu-tab" data-filter="sides" role="tab">Sides</button>
+          <button class="menu-tab" data-filter="drinks" role="tab">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"><!-- items injected by JS --></div>
+      </div>
+    </section>
+
+    <!-- ======= CTA banner ======= -->
+    <section class="cta" id="order">
+      <div class="container cta-box">
+        <div>
+          <h2>Hungry right now?<br /><span class="accent">Get 20% off</span> your first order.</h2>
+          <p>Use code <strong>BITE20</strong> at checkout. Limited to online orders this month.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary">Place Your Order</a>
+          <a href="#contact" class="btn btn-ghost">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials ======= -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">What our customers <span class="accent">say</span></h2>
+        <p class="section-sub">Real reviews from real food lovers.</p>
+        <div class="testimonials-grid">
+          <article class="testimonial-card t-red">
+            <span class="quote-mark">&ldquo;</span>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rating-num">5.0</span></div>
+            <p>"The classic burger arrived hot and juicy in 22 minutes. Easily the best fast food in town."</p>
+            <div class="author">
+              <div class="avatar av-1">RA</div>
+              <div><strong>Rahim Ahmed</strong><span>Food Blogger</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card t-orange">
+            <span class="quote-mark">&ldquo;</span>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rating-num">5.0</span></div>
+            <p>"Ordered for a party of 12 — everything came fresh, well-packed and exactly on time. Highly recommended!"</p>
+            <div class="author">
+              <div class="avatar av-2">NJ</div>
+              <div><strong>Nusrat Jahan</strong><span>Office Team Lead</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card t-amber">
+            <span class="quote-mark">&ldquo;</span>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rating-num">5.0</span></div>
+            <p>"Crunchy fries, cheesy pizza and great prices. My kids demand Flame &amp; Grill every weekend now."</p>
+            <div class="author">
+              <div class="avatar av-3">TH</div>
+              <div><strong>Tanvir Hasan</strong><span>Verified Customer</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Order / Contact ======= -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Order or <span class="accent">get in touch</span></h2>
+          <p>Questions, bulk orders or catering? We reply within a few hours.</p>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span><strong>Hotline</strong> +880 1712-345678</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <span><strong>Email</strong> hello@flameandgrill.com</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span><strong>Branch</strong> Gulshan Avenue, Dhaka</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span><strong>Hours</strong> 10:00 AM — 12:00 AM, Open daily</span>
+            </li>
+          </ul>
+        </div>
+        <form class="order-form" id="orderForm" novalidate>
+          <h3>Quick order form</h3>
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Rahim Ahmed" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 01712-345678" required />
+          </div>
+          <div class="form-row">
+            <label for="item">Select item</label>
+            <select id="item" name="item" required>
+              <option value="" disabled selected>Choose an item&hellip;</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="qty">Quantity</label>
+            <input type="number" id="qty" name="qty" min="1" value="1" required />
+          </div>
+          <div class="form-row">
+            <label for="address">Delivery address</label>
+            <textarea id="address" name="address" rows="2" placeholder="House, road, area" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+          <p class="form-note" id="formNote" role="status" hidden>Order received! We will call you to confirm.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======= Footer ======= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <svg viewBox="0 0 40 40" class="logo-mark" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg-red-f" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#d43b2f"/><stop offset="1" stop-color="#8e1f16"/>
+              </linearGradient>
+              <linearGradient id="lg-gold-f" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f0c26b"/><stop offset="1" stop-color="#d9963d"/>
+              </linearGradient>
+            </defs>
+            <circle cx="20" cy="20" r="19" fill="url(#lg-red-f)"/>
+            <circle cx="20" cy="20" r="13.5" fill="#241d18"/>
+            <g stroke="url(#lg-gold-f)" stroke-width="1.3" stroke-linecap="round">
+              <line x1="13" y1="29.5" x2="27" y2="29.5"/>
+              <line x1="15.5" y1="26.5" x2="24.5" y2="26.5"/>
+            </g>
+            <path d="M20 11c2.6 2.9 4.6 5.4 4.6 8.1a4.6 4.6 0 0 1-9.2 0c0-1 .3-1.9.7-2.8l1.1 1.5c.2-.9.5-2 .9-2.9.4-1.1 1-2.2 1.9-3.9z" fill="url(#lg-gold-f)"/>
+            <path d="M20 16.4c1.2 1.4 2 2.4 2 3.2a2 2 0 0 1-4 0c0-.5.3-1 .6-1.5l.5.7c.1-.5.2-.9.9-2.4z" fill="#fff6e8"/>
+          </svg>
+          <span>Flame <span class="accent">&amp; Grill</span></span>
+        </a>
+        <p>Fresh &amp; tasty fast food, made to order and delivered fast across the city.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">Why Us</a></li>
+          <li><a href="#order">Order</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Delivery Policy</a></li>
+          <li><a href="#contact">Refund Policy</a></li>
+          <li><a href="#contact">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#home" aria-label="Facebook">f</a>
+          <a href="#home" aria-label="Instagram">&#9733;</a>
+          <a href="#home" aria-label="TikTok">t</a>
+        </div>
+        <p class="hours">Open daily 10 AM — 12 AM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">&copy; 2026 Flame &amp; Grill. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>
